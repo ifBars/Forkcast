@@ -9,7 +9,10 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We use your location to find nearby restaurants."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +22,13 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
     },
     "web": {
       "output": "static",
@@ -43,6 +52,21 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "GEOAPIFY_BASE_URL": "https://api.geoapify.com/v2/places",
+      "GEOAPIFY_DETAILS_BASE_URL": "https://api.geoapify.com/v2/place-details",
+      "EXPO_PUBLIC_GEOAPIFY_API_KEY": "4e3cd4c0fa6a40a1a5e5dc268d7655e6",
+      "router": {},
+      "eas": {
+        "projectId": "4d0dba7b-5116-41c8-9200-d4f3280d2e98"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/4d0dba7b-5116-41c8-9200-d4f3280d2e98"
     }
   }
 }

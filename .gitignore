@@ -37,6 +37,10 @@ yarn-error.*
 *.tsbuildinfo
 
 app-example
+AGENTS.md
+key.bat
+.cursor/
+.npm/*
 
 # generated native folders
 /ios
